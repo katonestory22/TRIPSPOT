@@ -200,7 +200,7 @@ nav ul {
 nav ul li {
 	margin: 0px;
 	display:inline-block;
-	float: left;
+	
 	}
 
 /* Styling the links */
@@ -600,7 +600,7 @@ section#about {
 }
 
 h4.title-hny {
-    color: #ffffff;
+    color: #030000;
     font-size: 2em;
     line-height: 1.5em;
 }
@@ -1517,7 +1517,7 @@ h3.b-w3ltxt {
     margin-left: 40px;
 }
 .move-top {
-     margin-top:0.2em; */
+     margin-top:0.2em; 
 }
 }
 @media(max-width:640px) {
